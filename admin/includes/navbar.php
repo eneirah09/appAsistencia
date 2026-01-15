@@ -2,9 +2,9 @@
   <!-- Logo -->
   <a href="inicio.php" class="logo">
     <!-- mini logo para la barra lateral mini 50x50 pixels -->
-    <span class="logo-mini"><b>MD</b>P</span>
+    <span class="logo-mini"><b>AP</b>P</span>
     <!-- logo for regular state and mobile devices -->
-    <span class="logo-lg"><b>MDP</b>ASISTENCIA</span>
+    <span class="logo-lg"><b>APP</b>ASISTENCIA</span>
   </a>
   <!-- Header Navbar: style can be found in header.less -->
   <nav class="navbar navbar-static-top">

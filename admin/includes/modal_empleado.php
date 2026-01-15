@@ -88,7 +88,6 @@
           </div>
           <div class="form-group">
             <label for="photo" class="col-sm-3 control-label">Foto</label>
-
             <div class="col-sm-9">
               <input type="file" name="photo" id="photo">
             </div>
@@ -176,7 +175,6 @@
           </div>
           <div class="form-group">
             <label for="edit_schedule" class="col-sm-3 control-label">Horario</label>
-
             <div class="col-sm-9">
               <select class="form-control" id="edit_schedule" name="schedule">
                 <option selected id="schedule_val"></option>

@@ -11,14 +11,12 @@
 				<form class="form-horizontal" method="POST" action="asistencia_add.php">
 					<div class="form-group">
 						<label for="employee" class="col-sm-3 control-label">Código Empleado</label>
-
 						<div class="col-sm-9">
 							<input type="text" class="form-control" id="employee" name="employee" required>
 						</div>
 					</div>
 					<div class="form-group">
 						<label for="datepicker_add" class="col-sm-3 control-label">Fecha</label>
-
 						<div class="col-sm-9">
 							<div class="date">
 								<input type="text" class="form-control" id="datepicker_add" name="date" required>
@@ -27,7 +25,6 @@
 					</div>
 					<div class="form-group">
 						<label for="time_in" class="col-sm-3 control-label">Hora de Entrada</label>
-
 						<div class="col-sm-9">
 							<div class="bootstrap-timepicker">
 								<input type="text" class="form-control timepicker" id="time_in" name="time_in">
@@ -36,7 +33,6 @@
 					</div>
 					<div class="form-group">
 						<label for="time_out" class="col-sm-3 control-label">Hora de Salida</label>
-
 						<div class="col-sm-9">
 							<div class="bootstrap-timepicker">
 								<input type="text" class="form-control timepicker" id="time_out" name="time_out">
@@ -67,7 +63,6 @@
 					<input type="hidden" id="attid" name="id">
 					<div class="form-group">
 						<label for="datepicker_edit" class="col-sm-3 control-label">Fecha</label>
-
 						<div class="col-sm-9">
 							<div class="date">
 								<input type="text" class="form-control" id="datepicker_edit" name="edit_date">
@@ -76,7 +71,6 @@
 					</div>
 					<div class="form-group">
 						<label for="edit_time_in" class="col-sm-3 control-label">Hora Entrada</label>
-
 						<div class="col-sm-9">
 							<div class="bootstrap-timepicker">
 								<input type="text" class="form-control timepicker" id="edit_time_in" name="edit_time_in">
@@ -85,7 +79,6 @@
 					</div>
 					<div class="form-group">
 						<label for="edit_time_out" class="col-sm-3 control-label">Hora Salida</label>
-
 						<div class="col-sm-9">
 							<div class="bootstrap-timepicker">
 								<input type="text" class="form-control timepicker" id="edit_time_out" name="edit_time_out">
